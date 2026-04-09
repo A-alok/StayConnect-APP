@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "529927159526",
+    "project_id": "stayconnect-1",
+    "storage_bucket": "stayconnect-1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:529927159526:android:e178abe6b5b833f1118527",
+        "android_client_info": {
+          "package_name": "com.stayconnect.stayconnect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCf3ibCAAIUGslKr1U61ZdmyAFnAtTdB7I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
